@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<company name="TechCorp">
+	<departments>
+		<department name="Development">
+			<employee id="101">
+				<name>Alice</name>
+				<position>Backend Developer</position>
+				<skills>
+					<skill>C#</skill>
+					<skill>SQL</skill>
+				</skills>
+			</employee>
+			<employee id="102">
+				<name>Bob</name>
+				<position>Frontend Developer</position>
+				<skills>
+					<skill>JavaScript</skill>
+					<skill>React</skill>
+				</skills>
+			</employee>
+		</department>
+		<department name="HR">
+			<employee id="201">
+				<name>Clara</name>
+				<position>HR Manager</position>
+			</employee>
+		</department>
+		<department name="Sales">
+			<employee id="301">
+				<name>David</name>
+				<position>Sales Executive</position>
+			</employee>
+			<employee id="302">
+				<name>Eve</name>
+				<position>Account Manager</position>
+			</employee>
+		</department>
+	</departments>
+</company>
